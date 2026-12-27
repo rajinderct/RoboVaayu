@@ -9,7 +9,7 @@
 | ACEBOTT 20cm Dupont wire Female to Female | 1 | 175 |
 | L298N Motor Driver Module 2A | 1 | 179 |
 
-## Amazon.in (planned, Rs 578)
+## Amazon.in (ordered, Rs 578)
 | Item | Qty | Price (Rs) |
 |------|-----|-----------|
 | Fiftronics 18650 x2 holder with switch + 2x 2000mAh batteries | 1 | 299 |
